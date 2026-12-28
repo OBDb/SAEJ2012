@@ -1,0 +1,16 @@
+{
+  "groups": [
+    {"id": "misfire", "name": "Engine misfires", "path": "Engine.Misfires", "description": "A misfire is when the fuel in a cylinder doesn't burn properly. Symptoms include rough running, shaking and loss of power. A flashing check engine light means the misfire can damage the catalytic converter. Slow down, avoid hard acceleration and stop if the owner's manual says to. P0300 means the misfires aren't limited to one cylinder. For the other codes, the last two digits are the cylinder number. Cylinder numbering varies by manufacturer."}
+  ],
+  "codes": [
+    {"code": "P0300", "name": "Multiple cylinder misfires", "group": "misfire", "status": "confirmed"},
+    {"code": "P0301", "name": "Cylinder 1 misfire", "group": "misfire", "status": "confirmed"},
+    {"code": "P0302", "name": "Cylinder 2 misfire", "group": "misfire", "status": "confirmed"},
+    {"code": "P0303", "name": "Cylinder 3 misfire", "group": "misfire", "status": "confirmed"},
+    {"code": "P0304", "name": "Cylinder 4 misfire", "group": "misfire", "status": "confirmed"},
+    {"code": "P0305", "name": "Cylinder 5 misfire", "group": "misfire", "status": "confirmed"},
+    {"code": "P0306", "name": "Cylinder 6 misfire", "group": "misfire", "status": "confirmed"},
+    {"code": "P0307", "name": "Cylinder 7 misfire", "group": "misfire", "status": "confirmed"},
+    {"code": "P0308", "name": "Cylinder 8 misfire", "group": "misfire", "status": "confirmed"}
+  ]
+}
