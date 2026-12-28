@@ -33,10 +33,10 @@ Each Code includes:
 
 - **Code**: The DTC reported by the vehicle
 - **Name**: A short name for the fault
-- **Status**: Whether the meaning is a `candidate` or has been `confirmed`
 - **Group**: The Group that explains the Code (optional)
 - **Path**: Where the Code is listed, if different from its Group (optional)
 - **Filter**: The model years the meaning is limited to, in the same format as a signalset's `filter` (optional)
+- **Debug**: `dbg` is `true` until the meaning has been confirmed (optional)
 
 ### Groups
 
@@ -61,7 +61,7 @@ For example, the `misfire` Group explains all of the cylinder misfire Codes:
     {"id": "misfire", "name": "Engine misfires", "path": "Engine.Misfires", "description": "A misfire is when..."}
   ],
   "codes": [
-    {"code": "P0301", "name": "Cylinder 1 misfire", "group": "misfire", "status": "candidate"}
+    {"code": "P0301", "name": "Cylinder 1 misfire", "group": "misfire"}
   ]
 }
 ```
@@ -75,7 +75,7 @@ When adding or changing a Code:
 - Write the name and description in your own words. Do not copy text from manuals, websites or apps.
 - Describe the type of reference you used: manufacturer documentation, a repair guide or a confirmed repair. Code lookup websites are not sufficient.
 - Do not name the reference in the pull request. A maintainer may ask for it by email.
-- Set the status to `candidate`. A maintainer will change it to `confirmed` once the meaning has been verified.
+- Set `dbg` to `true`. A maintainer will remove it once the meaning has been verified.
 - Remove any VINs and locations.
 
 ## Resources
