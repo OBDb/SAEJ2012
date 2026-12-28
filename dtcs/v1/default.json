@@ -1,6 +1,7 @@
 {
   "groups": [
     {"id": "airIntakeSensor", "name": "Air flow and intake sensors", "path": "Engine.Air intake", "description": "These sensors measure the flow, pressure and temperature of the air going into the engine. The engine computer uses them to work out how much fuel to add. These codes mean a sensor's signal is missing, intermittent or not what the computer expects. Symptoms can include rough idling, slow acceleration and low power. Check that the air filter is clean and fitted properly. A blocked filter can set some of these codes. Other causes can include an air leak, a dirty or faulty sensor, or damaged wiring. Have the cause found and fixed. On some cars the pressure codes are about the air outside the engine."},
+    {"id": "batteryCharging", "name": "Battery and charging", "path": "Electrical.Charging", "description": "These codes are about the alternator, the battery or the wiring that connects them to the engine computer. The alternator charges the battery while the engine is running. If the battery warning light comes on while you're driving, stop somewhere safe as soon as you can and turn off the engine. Driving with the light on can drain the battery. Don't drive if the alternator's drive belt is loose, broken or missing. Causes can include a problem with that belt, a faulty alternator or battery, or damaged wiring. Have the charging system checked and fixed."},
     {"id": "camshaftTiming", "name": "Camshaft timing", "path": "Engine.Camshaft timing", "description": "The camshafts open and close the engine's valves. Many engines use oil pressure to adjust when that happens. These codes mean a camshaft isn't where the engine computer expects it, or its control has an electrical fault. Symptoms can include slower acceleration or a rattle from the front of the engine. Check the engine oil level first. Causes can include a faulty oil control valve, damaged wiring or a stretched timing chain. Have the cause found and fixed. On engines with two camshafts per bank, which one is A depends on the manufacturer."},
     {"id": "catalyticConverter", "name": "Catalytic converter", "path": "Engine.Catalyst", "description": "The catalytic converter isn't cleaning the exhaust as well as it should. The engine computer checks it by comparing the sensors before and after the converter. Causes can include a damaged converter or a faulty sensor. Misfires and other engine faults can damage a converter. Have those faults fixed before the converter is replaced. A warm-up converter is a smaller one closer to the engine."},
     {"id": "coolantTemperature", "name": "Coolant temperature", "path": "Engine.Coolant temperature", "description": "Sensors tell the engine computer how hot the coolant is. The thermostat holds coolant back until the engine warms up. These codes mean a sensor's reading is faulty or the engine warmed up too slowly. Symptoms can include hard starting, uneven idling and a weak heater. A thermostat stuck open can keep the engine too cool. Other causes can include low coolant, a faulty sensor or damaged wiring. Let the engine cool before you check the coolant level. Codes about voltage describe the sensor's signal. They don't mean the engine is too cold or too hot."},
@@ -183,6 +184,16 @@
     {"code": "P0522", "name": "Engine oil pressure sensor voltage too low", "group": "engineOilPressure"},
     {"code": "P0523", "name": "Engine oil pressure sensor voltage too high", "group": "engineOilPressure"},
     {"code": "P0524", "name": "Engine oil pressure too low", "group": "engineOilPressure"},
+    {"code": "P0560", "name": "Electrical system voltage fault", "group": "batteryCharging"},
+    {"code": "P0561", "name": "Electrical system voltage unstable", "group": "batteryCharging"},
+    {"code": "P0562", "name": "Electrical system voltage too low", "group": "batteryCharging"},
+    {"code": "P0563", "name": "Electrical system voltage too high", "group": "batteryCharging"},
+    {"code": "P0620", "name": "Alternator control circuit fault", "group": "batteryCharging"},
+    {"code": "P0621", "name": "Alternator warning light terminal circuit fault", "group": "batteryCharging"},
+    {"code": "P0622", "name": "Alternator field terminal circuit fault", "group": "batteryCharging"},
+    {"code": "P0623", "name": "Alternator warning light control circuit fault", "group": "batteryCharging"},
+    {"code": "P0625", "name": "Alternator field terminal signal too low", "group": "batteryCharging"},
+    {"code": "P0626", "name": "Alternator field terminal signal too high", "group": "batteryCharging"},
     {"code": "P2096", "name": "Bank 1 mixture fault after the converter", "group": "fuelMixture"},
     {"code": "P2097", "name": "Bank 1 mixture fault after the converter", "group": "fuelMixture"},
     {"code": "P2098", "name": "Bank 2 mixture fault after the converter", "group": "fuelMixture"},
@@ -212,6 +223,11 @@
     {"code": "P2271", "name": "Bank 1 oxygen sensor 2 stuck rich", "group": "oxygenSensor"},
     {"code": "P2272", "name": "Bank 2 oxygen sensor 2 stuck lean", "group": "oxygenSensor"},
     {"code": "P2273", "name": "Bank 2 oxygen sensor 2 stuck rich", "group": "oxygenSensor"},
+    {"code": "P2500", "name": "Alternator warning light terminal signal too low", "group": "batteryCharging"},
+    {"code": "P2501", "name": "Alternator warning light terminal signal too high", "group": "batteryCharging"},
+    {"code": "P2502", "name": "Charging system voltage fault", "group": "batteryCharging"},
+    {"code": "P2503", "name": "Charging system voltage too low", "group": "batteryCharging"},
+    {"code": "P2504", "name": "Charging system voltage too high", "group": "batteryCharging"},
     {"code": "P2560", "name": "Engine coolant level too low", "group": "engineOverheating"}
   ]
 }
