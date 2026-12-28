@@ -1,8 +1,15 @@
 {
   "groups": [
+    {"id": "fuelMixture", "name": "Fuel mixture", "path": "Engine.Fuel mixture", "description": "An engine needs the right mix of fuel and air. Too lean means too little fuel and too rich means too much. The engine computer reads sensors in the exhaust and adjusts the fuel to correct the mixture. These codes mean the correction got too large. Symptoms can include rough running and loss of power. An air leak or a clogged injector can make the mixture too lean. A leaking injector or high fuel pressure can make it too rich. A faulty sensor can cause either. Some causes can damage the catalytic converter. Have the cause found and fixed. P2096 to P2099 are about the exhaust after the catalytic converter."},
     {"id": "misfire", "name": "Engine misfires", "path": "Engine.Misfires", "description": "A misfire is when the fuel in a cylinder doesn't burn properly. Symptoms include rough running, shaking and loss of power. A flashing check engine light means the misfire can damage the catalytic converter. Slow down, avoid hard acceleration and stop if the owner's manual says to. P0300 means the misfires aren't limited to one cylinder. For the other codes, the last two digits are the cylinder number."}
   ],
   "codes": [
+    {"code": "P0170", "name": "Bank 1 mixture fault", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P0171", "name": "Bank 1 mixture too lean", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P0172", "name": "Bank 1 mixture too rich", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P0173", "name": "Bank 2 mixture fault", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P0174", "name": "Bank 2 mixture too lean", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P0175", "name": "Bank 2 mixture too rich", "group": "fuelMixture", "status": "confirmed"},
     {"code": "P0300", "name": "Multiple cylinder misfires", "group": "misfire", "status": "confirmed"},
     {"code": "P0301", "name": "Cylinder 1 misfire", "group": "misfire", "status": "confirmed"},
     {"code": "P0302", "name": "Cylinder 2 misfire", "group": "misfire", "status": "confirmed"},
@@ -11,6 +18,22 @@
     {"code": "P0305", "name": "Cylinder 5 misfire", "group": "misfire", "status": "confirmed"},
     {"code": "P0306", "name": "Cylinder 6 misfire", "group": "misfire", "status": "confirmed"},
     {"code": "P0307", "name": "Cylinder 7 misfire", "group": "misfire", "status": "confirmed"},
-    {"code": "P0308", "name": "Cylinder 8 misfire", "group": "misfire", "status": "confirmed"}
+    {"code": "P0308", "name": "Cylinder 8 misfire", "group": "misfire", "status": "confirmed"},
+    {"code": "P2096", "name": "Bank 1 mixture too lean after the converter", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2097", "name": "Bank 1 mixture too rich after the converter", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2098", "name": "Bank 2 mixture too lean after the converter", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2099", "name": "Bank 2 mixture too rich after the converter", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2177", "name": "Bank 1 mixture too lean above idle", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2178", "name": "Bank 1 mixture too rich above idle", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2179", "name": "Bank 2 mixture too lean above idle", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2180", "name": "Bank 2 mixture too rich above idle", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2187", "name": "Bank 1 mixture too lean at idle", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2188", "name": "Bank 1 mixture too rich at idle", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2189", "name": "Bank 2 mixture too lean at idle", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2190", "name": "Bank 2 mixture too rich at idle", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2191", "name": "Bank 1 mixture too lean under load", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2192", "name": "Bank 1 mixture too rich under load", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2193", "name": "Bank 2 mixture too lean under load", "group": "fuelMixture", "status": "confirmed"},
+    {"code": "P2194", "name": "Bank 2 mixture too rich under load", "group": "fuelMixture", "status": "confirmed"}
   ]
 }
