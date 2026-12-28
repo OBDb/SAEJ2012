@@ -1,5 +1,6 @@
 {
   "groups": [
+    {"id": "camshaftTiming", "name": "Camshaft timing", "path": "Engine.Camshaft timing", "description": "The camshafts open and close the engine's valves. Many engines use oil pressure to adjust when that happens. These codes mean a camshaft isn't where the engine computer expects it, or its control has an electrical fault. Symptoms can include slower acceleration or a rattle from the front of the engine. Check the engine oil level first. Causes can include a faulty oil control valve, damaged wiring or a stretched timing chain. Have the cause found and fixed. On engines with two camshafts per bank, which one is A depends on the manufacturer."},
     {"id": "coolantTemperature", "name": "Coolant temperature", "path": "Engine.Coolant temperature", "description": "Sensors tell the engine computer how hot the coolant is. The thermostat holds coolant back until the engine warms up. These codes mean a sensor's reading is faulty or the engine warmed up too slowly. Symptoms can include hard starting, uneven idling and a weak heater. A thermostat stuck open can keep the engine too cool. Other causes can include low coolant, a faulty sensor or damaged wiring. Let the engine cool before you check the coolant level. Codes about voltage describe the sensor's signal. They don't mean the engine is too cold or too hot."},
     {"id": "engineOverheating", "name": "Engine overheating", "path": "Engine.Overheating", "description": "If the temperature gauge reads hot or a coolant warning light is on, stop somewhere safe and turn off the engine. Keep the hood closed while you see or hear steam. Never open the radiator or coolant cap while the engine is hot. Driving with an overheated engine can damage it or start a fire. These codes mean the coolant is too hot or its level is too low. Once the engine is cool, check the coolant level and look for leaks. Causes can include a leak, a failed cooling fan or a faulty thermostat. Have the cooling system checked as soon as possible."},
     {"id": "enginePositionSensor", "name": "Crankshaft and camshaft sensors", "path": "Engine.Position sensors", "description": "The crankshaft sensor tells the engine computer how fast the engine is turning. The camshaft sensors tell it which cylinder is due to fire. The computer uses both to time the fuel and spark. These codes mean a sensor's signal is missing, incorrect or intermittent. Symptoms can include hard starting, rough idling, limited power and stalling. The engine may not start at all. Causes can include a faulty sensor, damaged wiring or a corroded connector. Have the cause found and fixed. Some engines have two camshaft sensors on each bank, called A and B. Which one is on the intake side depends on the manufacturer."},
@@ -10,6 +11,22 @@
     {"id": "oxygenSensorHeater", "name": "Oxygen sensor heaters", "path": "Engine.Oxygen sensor heaters", "description": "Oxygen sensors must be hot to read the exhaust accurately. Each one has a small electric heater that warms it quickly after the engine starts. These codes mean a heater or its wiring has an electrical fault. If the heater for sensor 1 fails, the engine computer can take longer to start adjusting the fuel. Causes can include a failed heater, damaged wiring or water in a connector. The heater is built into the sensor. Have the wiring checked as well as the sensor."}
   ],
   "codes": [
+    {"code": "P0010", "name": "Bank 1 camshaft A timing control electrical fault", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0011", "name": "Bank 1 camshaft A timing off target", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0012", "name": "Bank 1 camshaft A timing too late", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0013", "name": "Bank 1 camshaft B timing control electrical fault", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0014", "name": "Bank 1 camshaft B timing off target", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0015", "name": "Bank 1 camshaft B timing too late", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0016", "name": "Bank 1 camshaft A out of step with crankshaft", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0017", "name": "Bank 1 camshaft B out of step with crankshaft", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0018", "name": "Bank 2 camshaft A out of step with crankshaft", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0019", "name": "Bank 2 camshaft B out of step with crankshaft", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0020", "name": "Bank 2 camshaft A timing control electrical fault", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0021", "name": "Bank 2 camshaft A timing off target", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0022", "name": "Bank 2 camshaft A timing too late", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0023", "name": "Bank 2 camshaft B timing control electrical fault", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0024", "name": "Bank 2 camshaft B timing off target", "group": "camshaftTiming", "status": "confirmed"},
+    {"code": "P0025", "name": "Bank 2 camshaft B timing too late", "group": "camshaftTiming", "status": "confirmed"},
     {"code": "P0030", "name": "Bank 1 oxygen sensor 1 heater control fault", "group": "oxygenSensorHeater", "status": "confirmed"},
     {"code": "P0031", "name": "Bank 1 oxygen sensor 1 heater voltage too low", "group": "oxygenSensorHeater", "status": "confirmed"},
     {"code": "P0032", "name": "Bank 1 oxygen sensor 1 heater voltage too high", "group": "oxygenSensorHeater", "status": "confirmed"},
